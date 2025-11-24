@@ -1,58 +1,17 @@
-/* Общие настройки */
-body {
-  margin: 0;
-  padding: 0;
-  background: #ffffff;
-  font-family: sans-serif;
-}
-
-/* Фиксированная верхняя плашка */
-.header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 1000;
-}
-
-.header img {
-  width: 100%;
-  height: auto;
+/* Показываем десктоп, прячем мобилу */
+img.desktop {
   display: block;
 }
-
-/* Отступ, чтобы скролл не залезал под плашку */
-body::before {
-  content: "";
-  display: block;
-  height: 90px;  /* подправим после загрузки */
-}
-
-/* Контейнер для блоков */
-.content img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-/* Десктопные показываем по умолчанию */
-.desktop {
-  display: block;
-}
-.mobile {
+img.mobile {
   display: none;
 }
 
-/* Мобильная версия */
+/* На мобиле наоборот */
 @media (max-width: 768px) {
-  .desktop {
+  img.desktop {
     display: none;
   }
-  .mobile {
+  img.mobile {
     display: block;
-  }
-
-  body::before {
-    height: 70px; /* подправим под мобильную плашку */
   }
 }
