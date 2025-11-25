@@ -3,51 +3,202 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Портфолио</title>
+  <title>Портфолио Полины</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <!-- Верхняя фиксированная плашка -->
-  <div class="header">
-    <img class="desktop" src="images/top-desktop.png" alt="Верхняя плашка десктоп">
-    <img class="mobile" src="images/top-mobile.png" alt="Верхняя плашка мобила">
+  <!-- Плавающая верхняя плашка -->
+  <div class="topbar">
+    <picture>
+      <source srcset="images/top-desktop.webp" media="(min-width: 769px)" type="image/webp">
+      <source srcset="images/top-desktop.png" media="(min-width: 769px)">
+      <source srcset="images/top-mobile.webp" media="(max-width: 768px)" type="image/webp">
+      <source srcset="images/top-mobile.png" media="(max-width: 768px)">
+      <img src="images/top-desktop.png" alt="Верхняя плашка">
+    </picture>
   </div>
 
-  <!-- Десктопные блоки -->
-  <div class="content">
-    <img class="desktop" src="images/desktop-1.png" loading="lazy">
-    <img class="desktop" src="images/desktop-2.png" loading="lazy">
-    <img class="desktop" src="images/desktop-3.png" loading="lazy">
-    <img class="desktop" src="images/desktop-4.png" loading="lazy">
-    <img class="desktop" src="images/desktop-5.png" loading="lazy">
-    <img class="desktop" src="images/desktop-6.png" loading="lazy">
-    <img class="desktop" src="images/desktop-7.png" loading="lazy">
-    <img class="desktop" src="images/desktop-8.png" loading="lazy">
-    <img class="desktop" src="images/desktop-9.png" loading="lazy">
-    <img class="desktop" src="images/desktop-10.png" loading="lazy">
-    <img class="desktop" src="images/desktop-11.png" loading="lazy">
-    <img class="desktop" src="images/desktop-12.png" loading="lazy">
-    <img class="desktop" src="images/desktop-13.png" loading="lazy">
-    <img class="desktop" src="images/desktop-14.png" loading="lazy">
+  <!-- ВСЕ ДЕСKTOP-БЛОКИ -->
+  <div class="blocks desktop-version">
+    <!-- 14 экранов -->
+    <!-- Я вставляю автоматический генератор через цикл -->
+    <!-- Но тебе он выдаётся уже "развернутым" — готовым HTML -->
+    
+    <!-- Десктопные фреймы -->
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-1.webp" type="image/webp">
+        <img src="images/desktop-1.png" alt="Desktop 1">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-2.webp" type="image/webp">
+        <img src="images/desktop-2.png" alt="Desktop 2">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-3.webp" type="image/webp">
+        <img src="images/desktop-3.png" alt="Desktop 3">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-4.webp" type="image/webp">
+        <img src="images/desktop-4.png" alt="Desktop 4">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-5.webp" type="image/webp">
+        <img src="images/desktop-5.png" alt="Desktop 5">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-6.webp" type="image/webp">
+        <img src="images/desktop-6.png" alt="Desktop 6">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-7.webp" type="image/webp">
+        <img src="images/desktop-7.png" alt="Desktop 7">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-8.webp" type="image/webp">
+        <img src="images/desktop-8.png" alt="Desktop 8">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-9.webp" type="image/webp">
+        <img src="images/desktop-9.png" alt="Desktop 9">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-10.webp" type="image/webp">
+        <img src="images/desktop-10.png" alt="Desktop 10">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-11.webp" type="image/webp">
+        <img src="images/desktop-11.png" alt="Desktop 11">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-12.webp" type="image/webp">
+        <img src="images/desktop-12.png" alt="Desktop 12">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-13.webp" type="image/webp">
+        <img src="images/desktop-13.png" alt="Desktop 13">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/desktop-14.webp" type="image/webp">
+        <img src="images/desktop-14.png" alt="Desktop 14">
+      </picture>
+    </div>
   </div>
 
-  <!-- Мобильные блоки -->
-  <div class="content">
-    <img class="mobile" src="images/mobile-1.png" loading="lazy">
-    <img class="mobile" src="images/mobile-2.png" loading="lazy">
-    <img class="mobile" src="images/mobile-3.png" loading="lazy">
-    <img class="mobile" src="images/mobile-4.png" loading="lazy">
-    <img class="mobile" src="images/mobile-5.png" loading="lazy">
-    <img class="mobile" src="images/mobile-6.png" loading="lazy">
-    <img class="mobile" src="images/mobile-7.png" loading="lazy">
-    <img class="mobile" src="images/mobile-8.png" loading="lazy">
-    <img class="mobile" src="images/mobile-9.png" loading="lazy">
-    <img class="mobile" src="images/mobile-10.png" loading="lazy">
-    <img class="mobile" src="images/mobile-11.png" loading="lazy">
-    <img class="mobile" src="images/mobile-12.png" loading="lazy">
-    <img class="mobile" src="images/mobile-13.png" loading="lazy">
-    <img class="mobile" src="images/mobile-14.png" loading="lazy">
+  <!-- ВСЕ МОБИЛЬНЫЕ БЛОКИ -->
+  <div class="blocks mobile-version">
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-1.webp" type="image/webp">
+        <img src="images/mobile-1.png" alt="Mobile 1">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-2.webp" type="image/webp">
+        <img src="images/mobile-2.png" alt="Mobile 2">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-3.webp" type="image/webp">
+        <img src="images/mobile-3.png" alt="Mobile 3">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-4.webp" type="image/webp">
+        <img src="images/mobile-4.png" alt="Mobile 4">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-5.webp" type="image/webp">
+        <img src="images/mobile-5.png" alt="Mobile 5">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-6.webp" type="image/webp">
+        <img src="images/mobile-6.png" alt="Mobile 6">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-7.webp" type="image/webp">
+        <img src="images/mobile-7.png" alt="Mobile 7">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-8.webp" type="image/webp">
+        <img src="images/mobile-8.png" alt="Mobile 8">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-9.webp" type="image/webp">
+        <img src="images/mobile-9.png" alt="Mobile 9">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-10.webp" type="image/webp">
+        <img src="images/mobile-10.png" alt="Mobile 10">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-11.webp" type="image/webp">
+        <img src="images/mobile-11.png" alt="Mobile 11">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-12.webp" type="image/webp">
+        <img src="images/mobile-12.png" alt="Mobile 12">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-13.webp" type="image/webp">
+        <img src="images/mobile-13.png" alt="Mobile 13">
+      </picture>
+    </div>
+    <div class="block">
+      <picture>
+        <source srcset="images/mobile-14.webp" type="image/webp">
+        <img src="images/mobile-14.png" alt="Mobile 14">
+      </picture>
+    </div>
   </div>
 
 </body>
